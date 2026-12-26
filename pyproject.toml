@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speculative-draft-tree-pruner"
+version = "0.1.0"
+description = "Prunes speculative draft trees via cumulative log-probs and expected E[tau] gain."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+speculative-draft-tree-pruner = "speculative_draft_tree_pruner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["speculative_draft_tree_pruner*"]
